@@ -1,0 +1,123 @@
+```html
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>SupportAI | Customer Support</title>
+    <link rel="stylesheet" href="static/style.css">
+    <script src="/static/script.js"></script>
+
+</head>
+<body>
+
+<div class="sidebar">
+    <h2>✦ SupportAI</h2>
+    <p class="menu-title">MENU</p>
+    <a class="active" href="#">▦ Dashboard</a>
+    <a href="#analyzer">✧ Analyze Complaint</a>
+    <a href="#history">◷ Complaint History</a>
+    <a href="#about">⚙ Settings</a>
+
+    <div class="sidebar-bottom">
+        <h3>AI Support Assistant</h3>
+        <p>Smart complaint analysis powered by AI.</p>
+    </div>
+</div>
+
+<main>
+    <header>
+        <div>
+            <h1>Customer Support Dashboard</h1>
+            <p>Analyze, understand and resolve customer complaints.</p>
+        </div>
+        <span class="status">● System Online</span>
+    </header>
+
+    <section class="stats">
+        <div class="stat-card">
+            <p>Total Complaints</p>
+            <h2 id="totalCount">0</h2>
+        </div>
+        <div class="stat-card">
+            <p>High Priority</p>
+            <h2 id="highCount">0</h2>
+        </div>
+        <div class="stat-card">
+            <p>Negative Sentiment</p>
+            <h2 id="negativeCount">0</h2>
+        </div>
+    </section>
+
+    <section class="panel" id="analyzer">
+        <h2>AI Complaint Analyzer</h2>
+        <p>Enter the customer's complaint below.</p>
+
+        <textarea id="complaint"
+        placeholder="Example: My payment was deducted but my order was not confirmed..."></textarea>
+
+        <button id="analyzeBtn" onclick="analyzeComplaint()">
+            ✨ Analyze Complaint
+        </button>
+
+        <p id="errorMessage" class="error"></p>
+
+        <div id="result" class="result hidden">
+            <h3>AI Analysis Result</h3>
+            <div class="result-grid">
+                <div>
+                    <small>Category</small>
+                    <p id="category"></p>
+                </div>
+                <div>
+                    <small>Sentiment</small>
+                    <p id="sentiment"></p>
+                </div>
+                <div>
+                    <small>Priority</small>
+                    <p id="priority"></p>
+                </div>
+            </div>
+
+            <h4>Suggested Action</h4>
+            <p id="action"></p>
+
+            <h4>AI Generated Reply</h4>
+            <p id="reply" class="reply"></p>
+        </div>
+    </section>
+
+    <section class="panel" id="history">
+        <h2>Recent Complaint History</h2>
+        <div id="historyList">
+            <p>No complaints analyzed yet.</p>
+        </div>
+    </section>
+
+    <!-- Settings Section -->
+<section class="panel" id="about">
+    <h2>Settings</h2>
+    <p>Manage your SupportAI application settings.</p>
+
+    <div class="settings-card">
+        <h3>Application Information</h3>
+        <p>Application Name: SupportAI</p>
+        <p>Version: 1.0</p>
+        <p>Status: Online</p>
+    </div>
+
+    <div class="settings-card">
+        <h3>AI Configuration</h3>
+        <p>AI Complaint Analysis: Enabled</p>
+        <p>Automatic Sentiment Detection: Enabled</p>
+        <p>Priority Detection: Enabled</p>
+    </div>
+</section>
+<footer>SupportAI © 2026 | Intelligent Customer Support</footer>
+
+</main>
+
+<script src="/staticscript.js"></script>
+</body>
+</html>
+```
