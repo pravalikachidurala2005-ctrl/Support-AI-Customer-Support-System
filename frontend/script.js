@@ -106,3 +106,20 @@ async function loadHistory() {
 }
 
 loadHistory();
+document.querySelectorAll(".sidebar a").forEach(link => {
+    link.addEventListener("click", function(event) {
+        event.preventDefault();
+
+        const targetId = this.getAttribute("href").substring(1);
+
+        document.querySelectorAll(".panel").forEach(panel => {
+            panel.classList.remove("active");
+        });
+
+        const targetPanel = document.getElementById(targetId);
+
+        if (targetPanel) {
+            targetPanel.classList.add("active");
+        }
+    });
+});
